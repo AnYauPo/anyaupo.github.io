@@ -138,6 +138,9 @@ nav a { display: inline-flex; align-items: center; min-height: var(--tap); }
 #apps { padding-top: 0; }
 .card-content { min-width: 0; }
 .card .tag { margin-top: var(--space-3); }
+#apps .card + .card { margin-top: var(--space-4); }
+.card-icon-image { overflow: hidden; background: none; }
+.card-icon-image img { width: 100%; height: 100%; }
 .about { display: grid; gap: var(--space-5); }
 .prose p + p { margin-top: var(--space-5); color: var(--muted); }
 .name-story { font-size: var(--text-lg); }
